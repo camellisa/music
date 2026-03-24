@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>晴天</title>
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#111;
+}
+</style>
+</head>
+
+<body>
+
+<iframe width="800" height="450"
+src="https://www.youtube.com/embed/DYptgVvkVLQ?autoplay=1&mute=0"
+title="晴天"
+frameborder="0"
+allow="autoplay"
+allowfullscreen>
+</iframe>
+
+</body>
+</html>
